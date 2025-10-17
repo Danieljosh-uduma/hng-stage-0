@@ -1,0 +1,257 @@
+/* default styles */
+*, *::after, *::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Inter", sans-serif;
+    background-color: #ffffff;
+    color: #ffffff;
+}
+li {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+
+    &:active {
+        transform: scale(0.698);
+    }
+    &:focus {
+        outline: 4px solid #d4b995fb;
+    }
+}
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* typography  */
+h2, h3 {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+h2 {
+    font-size: 2.5rem;
+    line-height: 2.8rem;
+}
+h3 {
+    font-size: 1.68rem;
+}
+p {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.57rem;
+}
+button {
+    border: none;
+    padding: 10px 30px;
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 6px;
+    transition: all 0.3s ease-in;
+
+    &:active {
+        transform: scale(0.698);
+    }
+    &:focus {
+        outline: 4px solid #dccdb9fb;
+    }
+}
+
+/* profile card */
+article {
+    display: grid;
+    grid-template: repeat(2, 1fr) / repeat(2, 1fr);
+    gap: 40px;
+    width: 1000px;
+    height: 100%;
+    background-color: #000000;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 3px 5px #deb88722;
+    padding: 40px;
+    position: relative;
+}
+
+/* Header  */
+header {
+    grid-column: 1 / 2;
+    grid-row: 1 / -1;
+
+    strong {
+        color: #deb887;
+    }
+}
+.figure {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    outline: 10px solid #deb887;
+    margin: 0 15px 30px;
+}
+.time {
+    background-image: linear-gradient(90deg, #eeddc7fa 80%, #cda571fa 100%);
+    position: absolute;
+    bottom: -20px;
+    right: 0;
+    color: #000000;
+    width: 280px;
+    padding: 8px 0 8px 16px;
+    margin: 20px 0;
+    border-bottom-right-radius: 12px;
+    border-top-left-radius: 50px;
+}
+.navlist {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+
+    li {
+        width: 48px;
+        height: 48px;
+        /* background-color: #deb887; */
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+.cta {
+    display: flex;
+    gap: 20px;
+}
+.fund-me {
+    background-color: #000000;
+    color: #deb887;
+    border: 2px solid #deb887;
+
+    &:hover {
+        background-color: #deb887;
+        color: #000000;
+    }
+}
+.endorse {
+    background-image: linear-gradient(90deg, #deb887 0%, #f7d7b1 60%, #deb887 100%);
+}
+.icon {
+    width: 100%;
+    height: 100%;
+}
+
+.code-box {
+    border: 1px solid #deb887;
+    font-family: "Share Tech Mono", monospace;
+    border-radius: 8px;
+
+    h3 {
+        border-bottom: 1px solid #deb887;
+        width: 100%;
+        padding: 15px 10px;
+    }
+    li {
+        list-style: i;
+        margin: 10px 30px;
+    }
+}
+
+/* Hobbies  */
+.hobbies {
+    grid-column: 2 / -1;
+    grid-row: 1 / 2;
+}
+
+/* Dislikes  */
+.dislike {
+    grid-column: 2 / -1;
+    grid-row: 2 / 3;
+}
+
+@media only screen and (max-width: 1024px) {
+    article {
+        width: 790px;
+    }
+    h2 {
+        font-size: 2.2rem;
+    }
+    h3 {
+        font-size: 1.5rem;
+    }
+}
+
+@media only screen and (max-width: 799px) {
+    article {
+        width: 90%;
+    }
+    h2 {
+        font-size: 1.9rem;
+    }
+    h3 {
+        font-size: 1.3rem;
+    }
+    p {
+        font-size: 0.89rem;
+    }
+}
+
+@media only screen and (max-width: 670px) {
+    article {
+        width: 90%;
+        grid-template: repeat(4, 1fr) / repeat(2, 1fr);
+    }
+    h2 {
+        font-size: 1.7rem;
+    }
+    h3 {
+        font-size: 1.3rem;
+    }
+    header {
+        grid-column: 1 / -1;
+        grid-row: 1 / 3;
+        text-align: center;
+    }
+    .hobbies {
+        grid-column: 1 / -1;
+        grid-row: 3 / 4;
+    }
+    .dislikes {
+        grid-column: 1 / -1;
+        grid-row: 4 / 5;
+    }
+    .figure {
+        margin: 20px auto;
+    }
+    .navlist {
+        width: 90%;
+        margin: 20px auto;
+        justify-content: center;
+    }
+    .cta {
+        width: 80%;
+        margin: 0 auto;
+        justify-content: center;
+    }
+}
+@media only screen and (max-width: 470px) {
+    article {
+        width: 100%;
+        margin: 0;
+        border-radius: 0;   
+    }
+    h2 {
+        font-size: 1.7rem;
+    }
+    h3 {
+        font-size: 1.3rem;
+    }
+    .navlist {
+        width: 90%;
+    }
+}
+

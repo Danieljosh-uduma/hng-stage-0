@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <!-- Inter Font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- Tech Mono Font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    
+    <!-- Style sheet -->
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <article data-testid="test-profile-card">
+        <header>
+            <figure class="figure">
+                <img 
+                    src="./profile-image.jpeg" 
+                    alt="A head shot of user smiling in a fun way."
+                    data-testid="test-user-avatar"
+                />
+            </figure>
+            <h2 data-testid="test-user-name">Daniel Uduma Josh</h2>
+            <p data-testid="test-user-bio">
+                I am an enthusiastic <strong data-testid="test-user-role">Frontend Developer</strong>. 
+                Creating web apps with great user experience and user interface. 
+                Overtime understanding user needs are now my core practices.
+            </p>
+            <div class="time" data-testid="test-user-container">
+                Current Time: <time datetime="2020" data-testid="test-user-time"></time>
+            </div>
+            
+            <nav data-testid="test-user-social-links">
+                <ul class="navlist">
+                    <li data-testid="test-user-social-twitter">
+                        <a href="https://x.com/UdumaJosh" target="_blank" rel="noopener noreferrer" title="x">
+                            <svg class="icon" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0,0,256,256">
+                                <g fill="#deb887" fill-rule="nonzero" stroke="none" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10" stroke-dasharray="" stroke-dashoffset="0" font-family="none" font-weight="none" font-size="none" text-anchor="none" style="mix-blend-mode: normal"><g transform="scale(5.12,5.12)"><path d="M11,4c-3.866,0 -7,3.134 -7,7v28c0,3.866 3.134,7 7,7h28c3.866,0 7,-3.134 7,-7v-28c0,-3.866 -3.134,-7 -7,-7zM13.08594,13h7.9375l5.63672,8.00977l6.83984,-8.00977h2.5l-8.21094,9.61328l10.125,14.38672h-7.93555l-6.54102,-9.29297l-7.9375,9.29297h-2.5l9.30859,-10.89648zM16.91406,15l14.10742,20h3.06445l-14.10742,-20z"></path></g></g>
+                            </svg>
+                        </a>
+                    </li>
+                    <li data-testid="test-user-social-linkedin">
+                        <a href="https://www.linkedin.com/in/daniel-uduma-824183287/" target="_blank" rel="noopener noreferrer" title="linkedIn">
+                            <svg class="icon" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0,0,256,256">
+                                <g fill="#deb887" fill-rule="nonzero" stroke="none" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10" stroke-dasharray="" stroke-dashoffset="0" font-family="none" font-weight="none" font-size="none" text-anchor="none" style="mix-blend-mode: normal"><g transform="scale(5.12,5.12)"><path d="M41,4h-32c-2.76,0 -5,2.24 -5,5v32c0,2.76 2.24,5 5,5h32c2.76,0 5,-2.24 5,-5v-32c0,-2.76 -2.24,-5 -5,-5zM17,20v19h-6v-19zM11,14.47c0,-1.4 1.2,-2.47 3,-2.47c1.8,0 2.93,1.07 3,2.47c0,1.4 -1.12,2.53 -3,2.53c-1.8,0 -3,-1.13 -3,-2.53zM39,39h-6c0,0 0,-9.26 0,-10c0,-2 -1,-4 -3.5,-4.04h-0.08c-2.42,0 -3.42,2.06 -3.42,4.04c0,0.91 0,10 0,10h-6v-19h6v2.56c0,0 1.93,-2.56 5.81,-2.56c3.97,0 7.19,2.73 7.19,8.26z"></path></g></g>
+                            </svg>
+                        </a>
+                    </li>
+                    <li data-testid="test-user-social-instragram">
+                        <a href="https://www.instagram.com/josh_niels_?utm_source=qr&igsh=MTFnMjBwN3FqbWpiaA==" target="_blank" rel="noopener noreferrer" title="instagram">
+                            <svg class="icon" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0,0,256,256">
+                                <g fill="#deb887" fill-rule="nonzero" stroke="none" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10" stroke-dasharray="" stroke-dashoffset="0" font-family="none" font-weight="none" font-size="none" text-anchor="none" style="mix-blend-mode: normal"><g transform="scale(5.12,5.12)"><path d="M16,3c-7.17,0 -13,5.83 -13,13v18c0,7.17 5.83,13 13,13h18c7.17,0 13,-5.83 13,-13v-18c0,-7.17 -5.83,-13 -13,-13zM37,11c1.1,0 2,0.9 2,2c0,1.1 -0.9,2 -2,2c-1.1,0 -2,-0.9 -2,-2c0,-1.1 0.9,-2 2,-2zM25,14c6.07,0 11,4.93 11,11c0,6.07 -4.93,11 -11,11c-6.07,0 -11,-4.93 -11,-11c0,-6.07 4.93,-11 11,-11zM25,16c-4.96,0 -9,4.04 -9,9c0,4.96 4.04,9 9,9c4.96,0 9,-4.04 9,-9c0,-4.96 -4.04,-9 -9,-9z"></path></g></g>
+                            </svg>
+                        </a>
+                    </li>
+                    <li data-testid="test-user-social-github">
+                        <a href="https://github.com/Danieljosh-uduma" target="_blank" rel="noopener noreferrer" title="github">
+                            <figure class="icon">
+                                <img src="https://img.icons8.com/ios-filled/50/deb887/github.png" alt="github"/>
+                            </figure>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div data-testid="test-user-actions" class="cta">
+                <button type="button" class="fund-me">Hire me</button>
+                <button type="button" class="endorse">Endorse</button>
+            </div>
+        </header>
+
+        <section class="hobbies code-box" data-testid="test-user-hobbies">  
+            <h3 data-testid="text-user-hobbies-title">hobbies.txt</h3>
+            <ol data-testid="test-user-hobbies-list">
+                <li>Coding</li>
+                <li>Reading</li>
+                <li>Video gaming</li>
+                <li>Thinking</li>
+                <li>Learning</li>
+            </ol>
+        </section>
+
+        <section class="dislikes code-box" data-testid="test-user-dislikes">
+            <h3 data-testid="test-user-dislikes-title">dislikes.txt</h3>
+            <ul data-testid="test-user-dislikes-list">
+                <li>Pressure</li>
+                <li>Cooking</li>
+                <li>Tour</li>
+                <li>Sports</li>
+                <li>Lies</li>
+            </ul>
+        </section>
+
+        
+    </article>
+
+    <!-- script file -->
+    <script src="./index.js"></script>
+</body>
+</html>
